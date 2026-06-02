@@ -1,0 +1,172 @@
+/* ===================================================================
+   CSS PERSONALIZADO PARA INDEX.PHP - I.E. José Leonardo Ortiz
+   Sistema de Gestión AIP
+   ================================================================= */
+
+/* Colores institucionales del colegio - Más vibrantes */
+:root {
+    --rojo-institucional: #dc2626;     /* Rojo suave pero vibrante */
+    --dorado-institucional: #fbbf24;   /* Dorado suave */
+    --azul-institucional: #1e3a8a;     /* Azul marino suave */
+    --rojo-claro: #fca5a5;             /* Rojo muy claro */
+    --azul-claro: #93c5fd;             /* Azul muy claro */
+}
+
+/* Mejoras para la tabla AIP */
+.listado-aip-table {
+    font-size: 0.85rem !important;
+}
+
+.listado-aip-table th {
+    font-size: 0.8rem !important;
+    padding: 8px 6px !important;
+    vertical-align: middle !important;
+    background-color: var(--azul-institucional) !important;
+    color: white !important;
+}
+
+.listado-aip-table td {
+    padding: 8px 6px !important;
+    vertical-align: middle !important;
+}
+
+/* Responsive para pantallas pequeñas */
+@media (max-width: 1200px) {
+    .listado-aip-table {
+        font-size: 0.75rem !important;
+    }
+    
+    .listado-aip-table th,
+    .listado-aip-table td {
+        padding: 6px 4px !important;
+    }
+}
+
+@media (max-width: 992px) {
+    .listado-aip-table {
+        font-size: 0.7rem !important;
+    }
+    
+    .listado-aip-table th,
+    .listado-aip-table td {
+        padding: 4px 3px !important;
+    }
+}
+
+/* Scroll horizontal suave */
+.table-responsive {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+/* Colores institucionales para elementos del sistema */
+.bg-primary, .btn-primary {
+    background-color: var(--azul-institucional) !important;
+    border-color: var(--azul-institucional) !important;
+}
+
+.bg-info, .btn-info {
+    background-color: var(--azul-claro) !important;
+    border-color: var(--azul-claro) !important;
+}
+
+.bg-danger, .btn-danger {
+    background-color: var(--rojo-institucional) !important;
+    border-color: var(--rojo-institucional) !important;
+}
+
+.bg-warning, .btn-warning {
+    background-color: var(--dorado-institucional) !important;
+    border-color: var(--dorado-institucional) !important;
+    color: var(--azul-institucional) !important;
+}
+
+/* Header bar con colores institucionales más intensos */
+.header-bar {
+    background-color: var(--azul-institucional) !important;
+    background-image: none !important;
+    background: var(--azul-institucional) !important;
+    border-bottom: 3px solid var(--dorado-institucional) !important;
+    color: white !important;
+}
+
+/* Sidebar con colores institucionales */
+.sidebar {
+    border-left: 4px solid var(--dorado-institucional) !important;
+}
+
+.nav-link.active {
+    background-color: var(--azul-institucional) !important;
+    color: white !important;
+}
+
+.nav-link:hover {
+    background-color: var(--rojo-institucional) !important;
+    color: white !important;
+}
+
+/* Cards con bordes institucionales */
+.card-hover:hover {
+    border-color: var(--dorado-institucional) !important;
+    box-shadow: 0 4px 8px rgba(178, 34, 34, 0.3) !important;
+}
+
+/* Mejorar botones pequeños */
+.btn-sm {
+    padding: 0.2rem 0.4rem !important;
+    font-size: 0.7rem !important;
+}
+
+/* Footer con colores institucionales */
+.footer {
+    background-color: var(--rojo-institucional) !important;
+    border-top: 3px solid var(--dorado-institucional) !important;
+    color: white !important;
+}
+
+/* Cards específicas con colores del colegio */
+.border-primary {
+    border-color: var(--azul-institucional) !important;
+}
+
+.border-info {
+    border-color: var(--azul-claro) !important;
+}
+
+.border-danger {
+    border-color: var(--rojo-institucional) !important;
+}
+
+.border-warning {
+    border-color: var(--dorado-institucional) !important;
+}
+
+/* Colores sólidos institucionales */
+.bg-gradient-primary {
+    background-color: var(--azul-institucional) !important;
+    color: white !important;
+}
+
+.bg-gradient-danger {
+    background-color: var(--rojo-institucional) !important;
+    color: white !important;
+}
+
+.bg-gradient-warning {
+    background-color: var(--dorado-institucional) !important;
+    color: var(--azul-institucional) !important;
+}
+
+/* Ocultar elementos DataTables cuando no hay datos */
+.no-data-table .dataTables_wrapper .dataTables_length,
+.no-data-table .dataTables_wrapper .dataTables_filter,
+.no-data-table .dataTables_wrapper .dataTables_info,
+.no-data-table .dataTables_wrapper .dataTables_paginate {
+    display: none !important;
+}
+
+/* Evitar errores de DataTables en tablas vacías */
+table.dataTable tbody tr.no-data-row td {
+    border: none !important;
+    background: transparent !important;
+}

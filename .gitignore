@@ -1,0 +1,13 @@
+# Archivos de configuración con credenciales reales
+config/conexion.php
+
+# Archivos del sistema
+.vscode/
+paginaweb/.vscode/
+
+# Archivos temporales
+*.log
+*.tmp
+
+# Archivos de SQL con datos reales (contienen contraseñas hasheadas)
+sql/aip_bd.sql

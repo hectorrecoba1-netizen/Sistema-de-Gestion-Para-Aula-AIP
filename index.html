@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IE José Leonardo Ortiz - Chiclayo</title>
+    <link rel="icon" href="paginaweb/images/logo_colegio.jfif">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <link rel="stylesheet" href="paginaweb/styles.css">
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="top-bar-content">
+                <div class="top-bar-left">
+                    <a href="tel:987654321"><i class="fas fa-phone"></i> 976529857</a>
+                    <a href="mailto:contacto@iejlo.edu.pe"><i class="fas fa-envelope"></i> iejlo.edu.pe</a>
+                </div>
+                <div class="top-bar-right">
+                    <a href="https://www.facebook.com/IE.JoseLeonardoOrtiz.10823" target="_blank" class="social-link">
+                        <i class="fab fa-facebook"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <a href="#" class="logo-link" data-section="inicio">
+                        <img src="paginaweb/images/logo_colegio.jfif" alt="Logo IE José Leonardo Ortiz" class="logo">
+                        <span class="logo-text">IE JOSÉ LEONARDO ORTIZ</span>
+                    </a>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="#" class="nav-link active" data-section="inicio">
+                            <i class="fas fa-home"></i> INICIO
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link" data-section="nosotros">
+                            <i class="fas fa-users"></i> NOSOTROS
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link" data-section="servicios">
+                            <i class="fas fa-graduation-cap"></i> SERVICIOS
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link" data-section="galeria">
+                            <i class="fas fa-images"></i> GALERÍA
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link" data-section="contacto">
+                            <i class="fas fa-envelope"></i> CONTACTO
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="login.php" class="btn-login-nav">
+                            <i class="fas fa-sign-in-alt"></i> INICIAR SESIÓN
+                        </a>
+                    </li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content">
+        
+        <!-- SECCIÓN INICIO -->
+        <section id="inicio" class="section active">
+            <!-- Carrusel de Imágenes -->
+            <div class="carousel-container">
+                <div class="carousel-slides">
+                    <div class="carousel-slide active">
+                        <img src="paginaweb/images/fachadareal.jpg" alt="Fachada del colegio">
+                        <div class="carousel-caption">
+                            <h1>INSTITUCIÓN EDUCATIVA<br><span>JOSÉ LEONARDO ORTIZ</span></h1>
+                            <p>Formando líderes del mañana con excelencia académica</p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="paginaweb/images/imagen_fdazl.jpg" alt="Nuestros estudiantes">
+                        <div class="carousel-caption">
+                            <h1>EDUCACIÓN DE CALIDAD</h1>
+                            <p>Comprometidos con la formación integral de nuestros estudiantes</p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="paginaweb/images/deporte_2.jpg" alt="Actividades deportivas">
+                        <div class="carousel-caption">
+                            <h1>DESARROLLO INTEGRAL</h1>
+                            <p>Fomentamos el deporte y las actividades extracurriculares</p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="paginaweb/images/desarrollo_int.jpg" alt="Ceremonias especiales">
+                        <div class="carousel-caption">
+                            <h1>FORMACIÓN ACADEMICA</h1>
+                            <p>Construyendo tu futuro profesional con excelencia</p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="paginaweb/images/vistacol2.jpg" alt="Instalaciones">
+                        <div class="carousel-caption">
+                            <h1>INSTALACIONES MODERNAS</h1>
+                            <p>Espacios diseñados para el aprendizaje y desarrollo</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Controles del carrusel -->
+                <button class="carousel-control prev" aria-label="Anterior">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button class="carousel-control next" aria-label="Siguiente">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+                
+                <!-- Indicadores -->
+                <div class="carousel-indicators">
+                    <button class="indicator active" data-slide="0"></button>
+                    <button class="indicator" data-slide="1"></button>
+                    <button class="indicator" data-slide="2"></button>
+                    <button class="indicator" data-slide="3"></button>
+                    <button class="indicator" data-slide="4"></button>
+                </div>
+            </div>
+
+            <!-- Niveles Educativos -->
+            <div class="container">
+                <div class="section-intro">
+                    <h2>Disponemos de 2 niveles educativos</h2>
+                    <p>Una educación de calidad para la formación de la persona en todos los campos del conocimiento, basada en una preparación humanista, científica y artística.</p>
+                </div>
+
+                <div class="niveles-grid">
+                    <div class="nivel-card nivel-primaria">
+                        <div class="nivel-image">
+                            <img src="paginaweb/images/alumnos.jpg" alt="Primaria">
+                        </div>
+                        <h3>PRIMARIA</h3>
+                    </div>
+                    <div class="nivel-card nivel-secundaria">
+                        <div class="nivel-image">
+                            <img src="paginaweb/images/secundaria_2.jpg" alt="Secundaria">
+                        </div>
+                        <h3>SECUNDARIA</h3>
+                    </div>
+                </div>
+
+                <!-- Propuesta Educativa -->
+                <div class="propuesta-section">
+                    <div class="propuesta-content">
+                        <div class="propuesta-images">
+                            <img src="paginaweb/images/propuesta_educ.jpg" alt="Actividades" class="propuesta-img-1">
+                            <img src="paginaweb/images/prop_2.jpg" alt="Deportes" class="propuesta-img-2">
+                        </div>
+                        <div class="propuesta-text">
+                            <h2>Nuestra Propuesta Educativa</h2>
+                            <ul class="propuesta-list">
+                                <li><i class="fas fa-check"></i> Enfoque educativo humanista - científico</li>
+                                <li><i class="fas fa-check"></i> Metodología diseñada para el proceso de enseñanza-aprendizaje</li>
+                                <li><i class="fas fa-check"></i> Currículo por competencias</li>
+                                <li><i class="fas fa-check"></i> Desarrollo de habilidades blandas</li>
+                                <li><i class="fas fa-check"></i> Talleres de investigación, psicopedagógicos y artísticos</li>
+                                <li><i class="fas fa-check"></i> Actividades culturales y mesas de diálogo constantes</li>
+                                <li><i class="fas fa-check"></i> Docentes con amplia experiencia pedagógica</li>
+                                <li><i class="fas fa-check"></i> Sistema de tutoría y acompañamiento</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CTA Section -->
+                <div class="cta-section">
+                    <div class="cta-content">
+                        <h2>¿DESEA RECIBIR MÁS INFORMACIÓN?</h2>
+                        <p>Solicita una cita por videoconferencia o reserva una cita presencial</p>
+                    </div>
+                    <a href="#" class="btn-cta" data-section="contacto">CONTÁCTANOS</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN NOSOTROS -->
+        <section id="nosotros" class="section">
+            <div class="hero-banner hero-nosotros">
+                <img src="paginaweb/images/imagen_nosotros.png" alt="Sobre Nosotros">
+                <div class="hero-overlay"></div>
+                <div class="hero-text">
+                    <h1>SOBRE NOSOTROS</h1>
+                </div>
+            </div>
+
+            <div class="container">
+                <div class="nosotros-content">
+                    <div class="nosotros-image">
+                        <img src="paginaweb/images/quienes_somos.jpg" alt="Nuestro Equipo">
+                    </div>
+                    
+                    <div class="nosotros-text">
+                        <p>La Institución Educativa "José Leonardo Ortiz", brinda un servicio educativo de calidad para la formación de la persona en todos los campos del conocimiento, basada en el compromiso de un servicio educativo de calidad, sustentado en valores éticos y morales contribuyendo al desarrollo integral de nuestros estudiantes, con el propósito de lograr que ellos, asuman y respondan a las exigencias y retos sociales, culturales, científicos y tecnológicos de esta nueva realidad.</p>
+                    </div>
+                </div>
+
+                <div class="mision-vision">
+                    <div class="mv-card mision-card">
+                        <h3>Misión</h3>
+                        <p>Asumimos la responsabilidad de dar una formación integral a cada uno de nuestros alumnos en las distintas etapas de su desarrollo, desde el respeto a sus creencias, poniendo el máximo empeño en el cultivo de valores humanos y en la creación de hábitos de estudio, trabajo y convivencia que les permita una excelente formación académica y personal, acorde a las demandas de nuestra sociedad actual.</p>
+                    </div>
+                    <div class="mv-card vision-card">
+                        <h3>Visión</h3>
+                        <p>Ser una institución excelente generadora de buenas prácticas ambientales, comprometida con la formación de ciudadanos con mejor calidad de vida, autónomos y líderes capaces de asumir compromiso participativo en la sociedad y contribuir con el desarrollo sostenible de nuestro país, poniendo en práctica valores éticos y principios democráticos.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN SERVICIOS -->
+        <section id="servicios" class="section">
+            <div class="hero-banner hero-servicios">
+                <img src="paginaweb/images/imagen_fdazl.jpg" alt="Servicios">
+                <div class="hero-overlay"></div>
+                <div class="hero-text">
+                    <h1>NUESTROS SERVICIOS</h1>
+                </div>
+            </div>
+
+            <div class="container">
+                <div class="section-intro">
+                    <h2>Servicios Educativos de Calidad</h2>
+                    <p>Ofrecemos una educación integral que prepara a nuestros estudiantes para los desafíos del futuro</p>
+                </div>
+
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <h3>Educación Primaria</h3>
+                        <p>Formación básica integral para niños de 6 a 11 años, desarrollando habilidades fundamentales en todas las áreas del conocimiento.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-book"></i>
+                        </div>
+                        <h3>Educación Secundaria</h3>
+                        <p>Preparación académica sólida para adolescentes, con enfoque en el desarrollo de competencias para la vida y el trabajo.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-laptop"></i>
+                        </div>
+                        <h3>Tecnología Educativa</h3>
+                        <p>Integración de herramientas tecnológicas modernas para potenciar el aprendizaje y preparar a los estudiantes para el futuro digital.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3>Actividades Extracurriculares</h3>
+                        <p>Programas deportivos, culturales y artísticos que complementan la formación académica y desarrollan talentos especiales.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN GALERÍA -->
+        <section id="galeria" class="section">
+            <div class="hero-banner hero-galeria">
+                <img src="paginaweb/images/foto3.jpg" alt="Galería">
+                <div class="hero-overlay"></div>
+                <div class="hero-text">
+                    <h1>GALERÍA DE FOTOGRAFÍAS</h1>
+                </div>
+            </div>
+
+            <div class="container">
+                <div class="section-intro">
+                    <h2>Momentos Especiales</h2>
+                    <p>Contamos con modernos y confortables ambientes para el aprendizaje y desarrollo de nuestros alumnos</p>
+                </div>
+
+                <div class="gallery-grid">
+                    <div class="gallery-item" data-image="paginaweb/images/fachadareal.jpg">
+                        <img src="paginaweb/images/fachadareal.jpg" alt="Fachada del colegio">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-image="paginaweb/images/alumnos.jpg">
+                        <img src="paginaweb/images/alumnos.jpg" alt="Alumnos">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-image="paginaweb/images/actividades_ac.jpg">
+                        <img src="paginaweb/images/actividades_ac.jpg" alt="Actividades académicas">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-image="paginaweb/images/deportivos.jpg">
+                        <img src="paginaweb/images/deportivos.jpg" alt="Actividades deportivas">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-image="paginaweb/images/fotografias.jpg">
+                        <img src="paginaweb/images/fotografias.jpg" alt="Marchas Escolares">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-image="paginaweb/images/concursos_arte.jpg">
+                        <img src="paginaweb/images/concursos_arte.jpg" alt="Concursos Escolares">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN CONTACTO -->
+        <section id="contacto" class="section">
+            <div class="hero-banner hero-contacto">
+                <img src="paginaweb/images/contactanos.jpg" alt="Contacto">
+                <div class="hero-overlay"></div>
+                <div class="hero-text">
+                    <h1>CONTÁCTANOS</h1>
+                </div>
+            </div>
+
+            <div class="container">
+                <div class="contacto-wrapper">
+                    <div class="contacto-left">
+                        <h2>Contáctanos</h2>
+                        <p>Si desea información o tiene alguna consulta, agradecemos nos haga saber, por cualquiera de estas vías:</p>
+                        
+                        <div class="contacto-info-items">
+                            <div class="contacto-info-item">
+                                <div class="contacto-icon">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div>
+                                    <h4>EMAIL</h4>
+                                    <p>iejlo.edu.pe</p>
+                                </div>
+                            </div>
+                            <div class="contacto-info-item">
+                                <div class="contacto-icon">
+                                    <i class="fab fa-whatsapp"></i>
+                                </div>
+                                <div>
+                                    <h4>WHATSAPP</h4>
+                                    <p>976 529 857</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <a href="https://wa.me/51917750706?text=Hola,%20me%20gustaría%20obtener%20información%20sobre%20la%20IE%20José%20Leonardo%20Ortiz" 
+                           target="_blank" 
+                           class="btn-whatsapp-contact">
+                            <i class="fab fa-whatsapp"></i> Contactar por WhatsApp
+                        </a>
+                    </div>
+
+                    <div class="contacto-right">
+                        <form id="consultaForm">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <input type="text" name="nombre" placeholder="Nombres y Apellidos" required>
+                                </div>
+                                <div class="form-group">
+                                    <input type="email" name="email" placeholder="E-mail" required>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <input type="tel" name="telefono" placeholder="Celular" required>
+                                </div>
+                                <div class="form-group">
+                                    <input type="text" name="ciudad" placeholder="Ciudad">
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <select name="tipo_consulta" required>
+                                    <option value="">Asunto</option>
+                                    <option value="Información General">Información General</option>
+                                    <option value="Matrícula">Matrícula</option>
+                                    <option value="Admisión">Admisión</option>
+                                    <option value="Consulta Académica">Consulta Académica</option>
+                                    <option value="Reclamo o Sugerencia">Reclamo o Sugerencia</option>
+                                    <option value="Otro">Otro</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <textarea name="mensaje" placeholder="Mensaje" rows="5" required></textarea>
+                            </div>
+                            <button type="submit" class="btn-submit">
+                                <i class="fas fa-paper-plane"></i> ENVIAR
+                            </button>
+                            <div id="formMessage" class="form-message"></div>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Mapa y Dirección -->
+                <div class="visitanos-section">
+                    <div class="visitanos-content">
+                        <div class="visitanos-info">
+                            <h3>Visítanos:</h3>
+                            <div class="direccion-item">
+                                <i class="fas fa-map-marker-alt"></i> 
+                                <div>
+                                    <strong>Dirección:</strong><br>
+                                    Chiclayo, Lambayeque, Perú
+                                </div>
+                            </div>
+                            <div class="direccion-item">
+                                <i class="fas fa-clock"></i> 
+                                <div>
+                                    <strong>Horario:</strong><br>
+                                    De lunes a viernes de 7.00 a.m. - 7.30 p.m.
+                                </div>
+                            </div>
+                            <div class="direccion-item">
+                                <i class="fas fa-phone"></i> 
+                                <div>
+                                    <strong>Teléfono:</strong><br>
+                                    976529857
+                                </div>
+                            </div>
+                        </div>
+                        <div class="mapa-container">
+                            <iframe 
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3962.158633706487!2d-79.8391318252446!3d-6.750499593245953!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x904cef90244d08ed%3A0x5b2f5ccf9f17c5c5!2sI.E.%20Jos%C3%A9%20Leonardo%20Ortiz!5e0!3m2!1ses!2spe!4v1778079180993!5m2!1ses!2spe" 
+                                width="100%" 
+                                height="350" 
+                                style="border:0; border-radius: 15px;" 
+                                allowfullscreen="" 
+                                loading="lazy" 
+                                referrerpolicy="no-referrer-when-downgrade">
+                            </iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <img src="paginaweb/images/logo_colegio.jfif" alt="Logo" class="footer-logo">
+                    <h4>Nosotros</h4>
+                    <p>Somos una Institución Educativa comprometida con la formación integral de nuestros estudiantes.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Informes y consultas</h4>
+                    <p><i class="fas fa-phone"></i> 976529857</p>
+                    <p><i class="fas fa-envelope"></i> iejlo.edu.pe</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Síguenos</h4>
+                    <div class="footer-social">
+                        <a href="https://www.facebook.com/IE.JoseLeonardoOrtiz.10823" target="_blank">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Institución Educativa José Leonardo Ortiz. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox">
+        <span class="lightbox-close">&times;</span>
+        <img class="lightbox-content" id="lightbox-img">
+        <div class="lightbox-nav">
+            <button class="lightbox-prev"><i class="fas fa-chevron-left"></i></button>
+            <button class="lightbox-next"><i class="fas fa-chevron-right"></i></button>
+        </div>
+    </div>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/51917750706?text=Hola,%20me%20gustaría%20obtener%20información%20sobre%20la%20IE%20José%20Leonardo%20Ortiz" 
+       class="whatsapp-float" 
+       target="_blank"
+       aria-label="Contactar por WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="paginaweb/script.js"></script>
+</body>
+</html>
+
+
