@@ -1,16 +1,16 @@
-# 🏫 Sistema de Gestión AIP - I.E. José Leonardo Ortiz
+#  Sistema de Gestión AIP - I.E. José Leonardo Ortiz
 
 Sistema web para la gestión del **Aula de Innovación Pedagógica (AIP)** de la Institución Educativa José Leonardo Ortiz, Chiclayo - Perú.
 
 ---
 
-## 📋 Descripción
+##  Descripción
 
 Este sistema permite registrar, gestionar y reportar el uso del Aula de Innovación Pedagógica por parte de los docentes. Incluye una página web institucional del colegio integrada como punto de entrada público.
 
 ---
 
-## 🚀 Tecnologías Utilizadas
+##  Tecnologías Utilizadas
 
 | Tecnología | Versión | Uso |
 |-----------|---------|-----|
@@ -54,7 +54,7 @@ registro-docentes/
 │   ├── guardar_usuario.php     # Crear usuario
 │   ├── actualizar_usuario.php  # Actualizar usuario
 │   ├── eliminar_usuario.php    # Eliminar usuario
-│   ├── consultar_reniec.php    # Consulta API MiAPI Cloud (⚠️ contiene token)
+│   ├── consultar_reniec.php    # Consulta API MiAPI Cloud ( contiene token)
 │   ├── exportar_aip.php        # Exportar registros AIP a Excel
 │   ├── exportar_listado_aip.php        # Exportar listado AIP a Excel
 │   ├── exportar_reporte_individual.php # Exportar reporte individual a Excel
@@ -69,7 +69,7 @@ registro-docentes/
 │   └── modal_ver_registro.php  # Ver detalle de registro AIP
 │
 ├── config/
-│   ├── conexion.php            # Configuración de BD (⚠️ contiene credenciales)
+│   ├── conexion.php            # Configuración de BD ( contiene credenciales)
 │   └── conexion.example.php    # Plantilla de configuración de BD
 │
 ├── css/
@@ -102,7 +102,7 @@ registro-docentes/
 
 **1. Clonar el repositorio**
 ```bash
-git clone https://github.com/TU_USUARIO/registro-docentes.git
+git clone https://github.com/hectorrecoba1-netizen/registro-docentes.git
 ```
 Colocar la carpeta en: `C:\xampp\htdocs\registro-docentes`
 
@@ -123,7 +123,7 @@ http://localhost/registro-docentes
 
 ---
 
-## 👥 Roles y Permisos
+##  Roles y Permisos
 
 | Funcionalidad | Admin | Profesor |
 |--------------|-------|---------|
@@ -139,7 +139,7 @@ http://localhost/registro-docentes
 
 ---
 
-## 🔐 Credenciales por defecto
+##  Credenciales por defecto
 
 ### Rol Administrador
 ```
@@ -153,38 +153,36 @@ Usuario:    Salome Terrones
 Contraseña: 123
 ```
 
-> ⚠️ Cambiar las contraseñas en producción.
-
 ---
 
-## ✨ Funcionalidades Principales
+##  Funcionalidades Principales
 
-### 📊 Dashboard (Admin)
+###  Dashboard (Admin)
 - Widgets con métricas: total de docentes, actividades del día, usuarios
 - Gráfico de Top 5 docentes más activos (Chart.js)
 - Tabla de alertas: docentes sin registro en el AIP por más de 30 días
 
-### 👨‍🏫 Gestión de Docentes
+###  Gestión de Docentes
 - Registro de docentes con autocompletado vía API RENIEC (MiAPI Cloud)
 - Los datos de nombres y DNI se obtienen automáticamente ingresando el DNI
 - Edición de datos institucionales (área, teléfono, correo)
 - Eliminación con confirmación
 
-### 📅 Registro de Actividades AIP
+###  Registro de Actividades AIP
 - Formulario completo: grado, sección, área, recursos TIC, horario, alumnos, actividad
 - Vista diferenciada según rol (admin ve todo, profesor ve solo lo suyo)
 - Exportación a Excel del listado
 
-### 📈 Reportes
+###  Reportes
 - Reporte individual por docente con métricas de uso
 - Exportación a Excel (CSV) y PDF con formato institucional
 
-### 👤 Gestión de Usuarios
+###  Gestión de Usuarios
 - Crear, editar y eliminar cuentas de usuarios
 - Roles: `admin` y `profesor`
 - Login insensible a tildes y mayúsculas
 
-### 🌐 Página Web Institucional
+###  Página Web Institucional
 - Diseño moderno con secciones: Inicio, Nosotros, Servicios, Galería, Contacto
 - Carrusel de imágenes automático
 - Formulario de contacto con EmailJS
@@ -194,7 +192,7 @@ Contraseña: 123
 
 ---
 
-## 🗄️ Estructura de la Base de Datos
+##  Estructura de la Base de Datos
 
 ### Tabla `profesores`
 | Campo | Tipo | Descripción |
@@ -252,7 +250,7 @@ Contraseña: 123
 
 ---
 
-## 👨‍💻 Desarrollado por
+##  Desarrollado por
 
 **[Hector Recoba]**  
 Prácticas profesionales - I.E. José Leonardo Ortiz, Chiclayo, Perú  
@@ -260,6 +258,6 @@ Prácticas profesionales - I.E. José Leonardo Ortiz, Chiclayo, Perú
 
 ---
 
-## 📄 Licencia
+##  Licencia
 
 Este proyecto fue desarrollado con fines educativos para la Institución Educativa José Leonardo Ortiz.
